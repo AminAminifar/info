@@ -11,7 +11,7 @@ published: true  # should be updated later
 
 <h2>Office</h2>
 <address>
-<strong>Room Ø22-605a-2</strong><br>
+<strong>Room Ø20-604a-2</strong><br>
 SDU Microelectronics<br>
 Institute of Mechanical and Electrical Engineering<br>
 University of Southern Denmark<br>
