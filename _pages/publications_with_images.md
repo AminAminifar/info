@@ -95,8 +95,8 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <p><b>Amin Aminifar</b>, Denisa-Andreea Constantinescu, David Atienza.</p>
   <p class="pub-venue">IEEE International Smart Cities Conference (ISC2), 2026</p>
   <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/ISC2_2026.pdf">PDF ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2026federated,
-  author    = {Aminifar, Amin and Constantinescu, Denisa-Andreea and Atienza, David},
   title     = {Federated Learning under Unreliable Clients for Water Monitoring},
+  author    = {Aminifar, Amin and Constantinescu, Denisa-Andreea and Atienza, David},
   booktitle = {2026 International Smart Cities Conference (ISC2)},
   year      = {2026},
   pages     = {1--8},    
