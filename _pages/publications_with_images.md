@@ -226,11 +226,13 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>A Novel Machine-Learning-Based Noise Detection Method for Photoplethysmography Signals</h3>
   <p>Khooyooz, Soheil, Jahanjoo, Anice, <b>Amin Aminifar</b>, TaheriNejad, Nima.</p>
   <p class="pub-venue">2024 46th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2024</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024A11,
-  title = {A Novel Machine-Learning-Based Noise Detection Method for Photoplethysmography Signals},
-  author = {Khooyooz and Soheil and Jahanjoo and Anice and Amin Aminifar and TaheriNejad and Nima},
-  booktitle = {2024 46th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{khooyooz2024novel,
+  title={A novel machine-learning-based noise detection method for photoplethysmography signals},
+  author={Khooyooz, Soheil and Jahanjoo, Anice and Aminifar, Amin and TaheriNejad, Nima},
+  booktitle={2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
+  pages={1--5},
+  year={2024},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
