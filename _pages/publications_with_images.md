@@ -239,11 +239,13 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>High-Accuracy Stress Detection Using Wrist-Worn PPG Sensors</h3>
   <p>Jahanjoo, Anice, TaheriNejad, Nima, <b>Amin Aminifar</b>.</p>
   <p class="pub-venue">IEEE International Symposium on Circuits and Systems (ISCAS), 2024</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024HighAccuracy12,
-  title = {High-Accuracy Stress Detection Using Wrist-Worn PPG Sensors},
-  author = {Jahanjoo and Anice and TaheriNejad and Nima and Amin Aminifar},
-  booktitle = {IEEE International Symposium on Circuits and Systems (ISCAS)},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{jahanjoo2024high,
+  title={High-accuracy stress detection using wrist-worn ppg sensors},
+  author={Jahanjoo, Anice and TaheriNejad, Nima and Aminifar, Amin},
+  booktitle={2024 IEEE International Symposium on Circuits and Systems (ISCAS)},
+  pages={1--5},
+  year={2024},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
