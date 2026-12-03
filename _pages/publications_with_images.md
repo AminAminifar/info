@@ -213,11 +213,13 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Harnessing Approximate Computing for Machine Learning</h3>
   <p>Shakibhamedan, Salar, <b>Amin Aminifar</b> and Luke Vassallo and Nima TaheriNejad.</p>
   <p class="pub-venue">IEEE Computer Society Annual Symposium on VLSI (ISVLSI), 2024</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024Harnessing10,
-  title = {Harnessing Approximate Computing for Machine Learning},
-  author = {Shakibhamedan and Salar and Amin Aminifar and Luke Vassallo and Nima TaheriNejad},
-  booktitle = {IEEE Computer Society Annual Symposium on VLSI (ISVLSI)},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{shakibhamedan2024harnessing,
+  title={Harnessing approximate computing for machine learning},
+  author={Shakibhamedan, Salar and Aminifar, Amin and Vassallo, Luke and TaheriNejad, Nima},
+  booktitle={2024 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)},
+  pages={585--591},
+  year={2024},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
