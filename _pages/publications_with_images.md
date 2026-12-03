@@ -94,34 +94,40 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Federated Learning under Unreliable Clients for Water Monitoring</h3>
   <p><b>Amin Aminifar</b>, Denisa-Andreea Constantinescu, David Atienza.</p>
   <p class="pub-venue">IEEE International Smart Cities Conference (ISC2), 2026</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2026Federated1,
-  title = {Federated Learning under Unreliable Clients for Water Monitoring},
-  author = {Amin Aminifar and Denisa-Andreea Constantinescu and David Atienza},
-  booktitle = {IEEE International Smart Cities Conference (ISC2)},
-  year = {2026}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2026federated,
+  author    = {Aminifar, Amin and Constantinescu, Denisa-Andreea and Atienza, David},
+  title     = {Federated Learning under Unreliable Clients for Water Monitoring},
+  booktitle = {2026 International Smart Cities Conference (ISC2)},
+  year      = {2026},
+  pages     = {1--8},    
+  organization={IEEE}
+  }
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection</h3>
   <p><b>Amin Aminifar</b>, Jonathan Dan, David Atienza.</p>
   <p class="pub-venue">International Joint Conference on Neural Networks (IJCNN), 2025</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025Federated2,
-  title = {Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection},
-  author = {Amin Aminifar and Jonathan Dan and David Atienza},
-  booktitle = {International Joint Conference on Neural Networks (IJCNN)},
-  year = {2025}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2025federated,
+  title={Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection},
+  author={Aminifar, Amin and Dan, Jonathan and Atienza, David},
+  booktitle={2025 International Joint Conference on Neural Networks (IJCNN)},
+  pages={1--10},
+  year={2025},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Robustness and Privacy Interplay in Patient Membership Inference</h3>
   <p>Anahita Baninajjar, <b>Amin Aminifar</b>, Kamran Hosseini, Amir Aminifar, Ahmed Rezine.</p>
   <p class="pub-venue">International Joint Conference on Neural Networks (IJCNN), 2025</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://portal.research.lu.se/files/227035246/RobustnessPrivacy_IJCNN25.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/IJCNN64981.2025.11227914">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025Robustness3,
-  title = {Robustness and Privacy Interplay in Patient Membership Inference},
-  author = {Anahita Baninajjar and Amin Aminifar and Kamran Hosseini and Amir Aminifar and Ahmed Rezine},
-  booktitle = {International Joint Conference on Neural Networks (IJCNN)},
-  year = {2025},
-  doi = {10.1109/IJCNN64981.2025.11227914}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://portal.research.lu.se/files/227035246/RobustnessPrivacy_IJCNN25.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/IJCNN64981.2025.11227914">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{baninajjar2025robustness,
+  title={Robustness and Privacy Interplay in Patient Membership Inference},
+  author={Baninajjar, Anahita and Aminifar, Amin and Hosseini, Kamran and Aminifar, Amir and Rezine, Ahmed},
+  booktitle={2025 International Joint Conference on Neural Networks (IJCNN)},
+  pages={1--8},
+  year={2025},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
