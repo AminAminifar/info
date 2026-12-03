@@ -147,22 +147,27 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>IDNoise: Resource-Aware Machine Learning-Based Noise and SNR Detection in Electrocardiogram Signals</h3>
   <p>Soheil Khooyooz, Vimala Bauer, Anice Jahanjoo, Mostafa Haghi, <b>Amin Aminifar</b>, Nima TaheriNejad.</p>
   <p class="pub-venue">47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2025</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025IDNoise5,
-  title = {IDNoise: Resource-Aware Machine Learning-Based Noise and SNR Detection in Electrocardiogram Signals},
-  author = {Soheil Khooyooz and Vimala Bauer and Anice Jahanjoo and Mostafa Haghi and Amin Aminifar and Nima TaheriNejad},
-  booktitle = {47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
-  year = {2025}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{khooyooz2025idnoise,
+  title={IDNoise: Resource-Aware Machine Learning-Based Noise and SNR Detection in Electrocardiogram Signals},
+  author={Khooyooz, Soheil and Bauer, Vimala and Jahanjoo, Anice and Haghi, Mostafa and Aminifar, Amin and TaheriNejad, Nima},
+  booktitle={2025 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
+  pages={1--7},
+  year={2025},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Privacy-Preserving Edge Federated Learning for Intelligent Mobile-Health Systems</h3>
   <p><b>Amin Aminifar</b>, Matin Shokri, Amir Aminifar.</p>
   <p class="pub-venue">Future Generation Computer Systems, 2024</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2024PrivacyPreserving6,
-  title = {Privacy-Preserving Edge Federated Learning for Intelligent Mobile-Health Systems},
-  author = {Amin Aminifar and Matin Shokri and Amir Aminifar},
-  journal = {Future Generation Computer Systems},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{aminifar2024privacy,
+  title={Privacy-preserving edge federated learning for intelligent mobile-health systems},
+  author={Aminifar, Amin and Shokri, Matin and Aminifar, Amir},
+  journal={Future Generation Computer Systems},
+  volume={161},
+  pages={625--637},
+  year={2024},
+  publisher={Elsevier}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
