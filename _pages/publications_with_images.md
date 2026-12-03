@@ -187,11 +187,13 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>RecogNoise: Machine-Learning-Based Recognition of Noisy Segments in Electrocardiogram Signals</h3>
   <p><b>Amin Aminifar</b>, Khooyooz, Soheil, Jahanjoo, Anice, Shakibhamedan, Salar, TaheriNejad, Nima.</p>
   <p class="pub-venue">IEEE International Symposium on Circuits and Systems (ISCAS), 2024</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024RecogNoise8,
-  title = {RecogNoise: Machine-Learning-Based Recognition of Noisy Segments in Electrocardiogram Signals},
-  author = {Amin Aminifar and Khooyooz and Soheil and Jahanjoo and Anice and Shakibhamedan and Salar and TaheriNejad and Nima},
-  booktitle = {IEEE International Symposium on Circuits and Systems (ISCAS)},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/ISCAS2024.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/ISCAS58744.2024.10558670">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2024recognoise,
+  title={Recognoise: Machine-learning-based recognition of noisy segments in electrocardiogram signals},
+  author={Aminifar, Amin and Khooyooz, Soheil and Jahanjoo, Anice and Shakibhamedan, Salar and TaheriNejad, Nima},
+  booktitle={2024 IEEE International Symposium on Circuits and Systems (ISCAS)},
+  pages={1--5},
+  year={2024},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
