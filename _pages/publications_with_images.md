@@ -174,11 +174,13 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>LightFF: Lightweight Inference for Forward-Forward Algorithm</h3>
   <p><b>Amin Aminifar</b>, Baichuan Huang, Azra Abtahi, Amir Aminifar.</p>
   <p class="pub-venue">27th European Conference on Artificial Intelligence, 2024</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024LightFF7,
-  title = {LightFF: Lightweight Inference for Forward-Forward Algorithm},
-  author = {Amin Aminifar and Baichuan Huang and Azra Abtahi and Amir Aminifar},
-  booktitle = {27th European Conference on Artificial Intelligence},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/ECAI2024.pdf">PDF ↗</a> <a href="https://doi.org/10.3233/FAIA240682">DOI ↗</a>  <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2024lightff,
+  title={LightFF: Lightweight Inference for Forward-Forward Algorithm},
+  author={Aminifar, Amin and Huang, Baichuan and Fahliani, Azra Abtahi and Aminifar, Amir},
+  booktitle={27th European Conference on Artificial Intelligence, ECAI-2024},
+  pages={1728--1735},
+  year={2024},
+  organization={IOS Press}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
