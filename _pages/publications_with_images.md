@@ -200,12 +200,13 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Privacy-Preserving Federated Interpretability</h3>
   <p>Abtahi, Azra, <b>Amin Aminifar</b>, Amir Aminifar.</p>
   <p class="pub-venue">IEEE International Conference on Big Data (BigData), 2024</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://lup.lub.lu.se/search/files/200283700/BigData2024_12_.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/BigData62323.2024.10825590">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024PrivacyPreserving9,
-  title = {Privacy-Preserving Federated Interpretability},
-  author = {Abtahi and Azra and Amin Aminifar and Amir Aminifar},
-  booktitle = {IEEE International Conference on Big Data (BigData)},
-  year = {2024},
-  doi = {10.1109/BigData62323.2024.10825590}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://lup.lub.lu.se/search/files/200283700/BigData2024_12_.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/BigData62323.2024.10825590">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{abtahi2024privacy,
+  title={Privacy-preserving federated interpretability},
+  author={Abtahi, Azra and Aminifar, Amin and Aminifar, Amir},
+  booktitle={2024 IEEE International Conference on Big Data (BigData)},
+  pages={7592--7601},
+  year={2024},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
