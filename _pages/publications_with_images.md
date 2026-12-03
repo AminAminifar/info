@@ -160,7 +160,7 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Privacy-Preserving Edge Federated Learning for Intelligent Mobile-Health Systems</h3>
   <p><b>Amin Aminifar</b>, Matin Shokri, Amir Aminifar.</p>
   <p class="pub-venue">Future Generation Computer Systems, 2024</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{aminifar2024privacy,
+  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://www.sciencedirect.com/science/article/pii/S0167739X24003972/pdfft?md5=967d2951f36ac1c92466c6a4ee5f41a2&pid=1-s2.0-S0167739X24003972-main.pdf">PDF ↗</a> <a href="https://doi.org/10.1016/j.future.2024.07.035">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{aminifar2024privacy,
   title={Privacy-preserving edge federated learning for intelligent mobile-health systems},
   author={Aminifar, Amin and Shokri, Matin and Aminifar, Amir},
   journal={Future Generation Computer Systems},
