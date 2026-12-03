@@ -252,11 +252,11 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>An Analytical Approach to Enhancing DNN Efficiency and Accuracy Using Approximate Multiplication</h3>
   <p>Shakibhamedan, Salar, Anice Jahanjoo, <b>Amin Aminifar</b>, Nima Amirafshar, Nima TaheriNejad, Axel Jantsch.</p>
   <p class="pub-venue">Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization (WANT@ICML), 2024</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024An13,
-  title = {An Analytical Approach to Enhancing DNN Efficiency and Accuracy Using Approximate Multiplication},
-  author = {Shakibhamedan and Salar and Anice Jahanjoo and Amin Aminifar and Nima Amirafshar and Nima TaheriNejad and Axel Jantsch},
-  booktitle = {Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization (WANT@ICML)},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{shakibhamedan2024analytical,
+  title={An analytical approach to enhancing dnn efficiency and accuracy using approximate multiplication},
+  author={Shakibhamedan, Salar and Jahanjoo, Anice and Aminifar, Amin and Amirafshar, Nima and TaheriNejad, Nima and Jantsch, Axel},
+  booktitle={2nd Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization (WANT@ ICML 2024)},
+  year={2024}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
