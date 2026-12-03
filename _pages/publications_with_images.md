@@ -9,27 +9,37 @@ author_profile: true
 You can also find my articles on <a href="{{ author.googlescholar }}">Google Scholar</a>.
 {% endif %}
 
+
 <style>
-/* Compact academic publication list; no year headings required. */
-.selected-publications { display: grid; gap: 1rem; margin: 1.2rem 0 2.2rem; }
-.selected-publication { border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem 1.2rem; }
-/* Featured paper thumbnails use existing repository visual abstracts. */
-.selected-publication { display: flex; align-items: flex-start; gap: 1.15rem; }
-.selected-publication .paper-thumb { flex: 0 0 160px; width: 160px; height: 110px; object-fit: contain; border-radius: 6px; background: #f7f8fa; }
-.selected-publication .paper-content { flex: 1; min-width: 0; }
-@media (max-width: 600px) {
-  .selected-publication { flex-direction: column; }
-  .selected-publication .paper-thumb { width: 100%; max-width: 260px; height: 145px; flex-basis: auto; }
+/* Publication page: featured papers and consistently structured full list */
+.selected-publications { display:grid; gap:1rem; margin:1.2rem 0 2.2rem; }
+.selected-publication { display:flex; align-items:flex-start; gap:1.15rem; border:1px solid #e5e7eb; border-radius:8px; padding:1rem 1.2rem; }
+.selected-publication .paper-thumb { flex:0 0 160px; width:160px; height:110px; object-fit:contain; border-radius:6px; background:#f7f8fa; }
+.selected-publication .paper-content { flex:1; min-width:0; }
+.selected-publication h3 { font-size:1.05rem; line-height:1.4; margin:0 0 .45rem; }
+.selected-publication p { margin:.25rem 0; line-height:1.55; }
+.selected-publication .venue { color:inherit; opacity:.8; font-size:.92em; }
+.selected-publication .links { margin-top:.55rem; font-size:.92em; }
+.publication-list { display:grid; gap:0; }
+.publication-entry { padding:1rem 0; border-bottom:1px solid #e5e7eb; text-align:left; }
+.publication-entry:last-child { border-bottom:0; }
+.publication-entry h3 { font-size:1.02rem; line-height:1.4; margin:0 0 .35rem; }
+.publication-entry p { margin:.18rem 0; line-height:1.5; }
+.publication-entry .pub-venue { font-size:.91em; opacity:.85; }
+.publication-entry .pub-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.55rem; margin-top:.4rem; font-size:.88em; }
+.publication-entry .pub-type { border-radius:100px; padding:.12rem .6rem; background:rgba(127,127,127,.13); font-weight:600; }
+.publication-entry .pub-actions a { text-decoration:none; }
+.publication-entry .bibtex-details { display:inline-block; position:relative; }
+.publication-entry .bibtex-details summary { cursor:pointer; color:#2980a6; list-style:none; }
+.publication-entry .bibtex-details summary::-webkit-details-marker { display:none; }
+.publication-entry .bibtex-details[open] { flex-basis:100%; }
+.publication-entry .bibtex-details pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:.83em; padding:.75rem; background:rgba(127,127,127,.08); border-radius:5px; }
+@media (max-width:600px) {
+  .selected-publication { flex-direction:column; }
+  .selected-publication .paper-thumb { width:100%; max-width:260px; height:145px; flex-basis:auto; }
 }
-.selected-publication h3 { font-size: 1.05rem; line-height: 1.4; margin: 0 0 .45rem; }
-.selected-publication p { margin: .25rem 0; line-height: 1.55; }
-.selected-publication .venue { color: #666; font-size: .92em; }
-.selected-publication .links { margin-top: .55rem; font-size: .92em; }
-.publication-list { list-style: none; padding-left: 0; margin-left: 0; }
-.publication-list > li { padding: .8rem 0; margin: 0; border-bottom: 1px solid #eaeaea; line-height: 1.6; text-align: left; }
-.publication-list > li:last-child { border-bottom: none; }
-.publication-list > li > p { margin: 0; }
 </style>
+
 
 ## Selected Publications
 
@@ -65,51 +75,330 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
 
 ## All Publications
 
-* <b>Amin Aminifar</b>, Denisa-Andreea Constantinescu, David Atienza. **Federated Learning under Unreliable Clients for Water Monitoring.** In IEEE International Smart Cities Conference (ISC2), 2026.
-* <b>Amin Aminifar</b>, Jonathan Dan, David Atienza. **Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection.** In International Joint Conference on Neural Networks (IJCNN), 2025.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/IJCNN2025_1.html)]
-* Anahita Baninajjar, <b>Amin Aminifar</b>, Kamran Hosseini, Amir Aminifar, Ahmed Rezine. **Robustness and Privacy Interplay in Patient Membership Inference.** In International Joint Conference on Neural Networks (IJCNN), 2025.
-[[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />](https://portal.research.lu.se/files/227035246/RobustnessPrivacy_IJCNN25.pdf) | [DOI](https://doi.org/10.1109/IJCNN64981.2025.11227914)]
-* Fatemeh Akbarian, Robbe Vlaeminck, Joran Verheijen, <b>Amin Aminifar</b>, Amir Aminifar. **Federated Learning for Obstacle Detection to Assist the Visually-Impaired Using Augmented Reality.** In 28th Euromicro Conference on Digital System Design (DSD), 2025.
-* Soheil Khooyooz, Vimala Bauer, Anice Jahanjoo, Mostafa Haghi, <b>Amin Aminifar</b>, Nima TaheriNejad. **IDNoise: Resource-Aware Machine Learning-Based Noise and SNR Detection in Electrocardiogram Signals.** In 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2025.
-* <b>Amin Aminifar</b>, Matin Shokri, Amir Aminifar. **Privacy-Preserving Edge Federated Learning for Intelligent Mobile-Health Systems.** In Future Generation Computer Systems (<i>Impact Factor: 6.1</i>), 2024.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/FGCS2024.html)]
-* <b>Amin Aminifar</b>, Baichuan Huang, Azra Abtahi, Amir Aminifar. **LightFF: Lightweight Inference for Forward-Forward Algorithm.** In 27th European Conference on Artificial Intelligence (<i>Acceptance Rate: 23%</i>), 2024.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/ECAI2024.html)]
-* <b>Amin Aminifar</b>, Khooyooz, Soheil, Jahanjoo, Anice, Shakibhamedan, Salar, TaheriNejad, Nima. **RecogNoise: Machine-Learning-Based Recognition of Noisy Segments in Electrocardiogram Signals.** IEEE International Symposium on Circuits and Systems (ISCAS), 2024.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/ISCAS2024.html)]
-* Abtahi, Azra, <b>Amin Aminifar</b>, Amir Aminifar. **Privacy-Preserving Federated Interpretability.** In IEEE International Conference on Big Data (BigData), 2024.
-[[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />](https://lup.lub.lu.se/search/files/200283700/BigData2024_12_.pdf) | [DOI](https://doi.org/10.1109/BigData62323.2024.10825590)]
-* Shakibhamedan, Salar, <b>Amin Aminifar</b> and Luke Vassallo and Nima TaheriNejad. **Harnessing Approximate Computing for Machine Learning.** IEEE Computer Society Annual Symposium on VLSI (ISVLSI), 2024.
-* Khooyooz, Soheil, Jahanjoo, Anice, <b>Amin Aminifar</b>, TaheriNejad, Nima. **A Novel Machine-Learning-Based Noise Detection Method for Photoplethysmography Signals.** 2024 46th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2024.
-* Jahanjoo, Anice, TaheriNejad, Nima, <b>Amin Aminifar</b>. **High-Accuracy Stress Detection Using Wrist-Worn PPG Sensors.** IEEE International Symposium on Circuits and Systems (ISCAS), 2024.
-* Shakibhamedan, Salar, Anice Jahanjoo, <b>Amin Aminifar</b>, Nima Amirafshar, Nima TaheriNejad, Axel Jantsch. **An Analytical Approach to Enhancing DNN Efficiency and Accuracy Using Approximate Multiplication** Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization (WANT@ICML), 2024.
-* <b>Amin Aminifar</b>, Shokri, Matin, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve. **Extremely Randomized Trees With Privacy Preservation for Distributed Structured Health Data.** IEEE Access, 2022.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/Access2022.html)]
-* <b>Amin Aminifar</b>. **Privacy-Preserving Machine Learning and Data Sharing in Healthcare Applications.** Ph.D. Thesis, 2022.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/Thesis2022.html)]
-* Lamo, Yngve, et al. **Towards adaptive technology in routine mental health care.** DIGITAL HEALTH, 2022.
-* <b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Ka I, Lamo, Yngve. **Privacy preserving distributed extremely randomized trees.** Proceedings of the 36th Annual ACM Symposium on Applied Computing (SAC), 2021.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/SAC2021.html)]
-* <b>Amin Aminifar</b>, Rabbi, Fazle, Lamo, Yngve. **Scalable Privacy-Preserving Distributed Extremely Randomized Trees for Structured Data With Multiple Colluding Parties.** ICASSP 2021-2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2021.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/ICASSP2021.html)]
-* <b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve. **Diversity-Aware Anonymization for Structured Health Data.** 2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2021.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/EMBC_2_2021.html)]
-* <b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve. **Monitoring Motor Activity Data for Detecting Patients’ Depression Using Data Augmentation and Privacy-Preserving Distributed Learning.** 2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2021.
-[[Details](https://aminaminifar.github.io/info/files/my_papers_html/EMBC_1_2021.html)]
-* Forooghifar, Farnaz, <b>Amin Aminifar</b>, Teijeiro, Tomas, Aminifar, Amir, Jeppesen, Jesper, Beniczky, Sandor, Atienza, David. **Self-Aware Anomaly-Detection for Epilepsy Monitoring on Low-Power Wearable Electrocardiographic Devices.** 2021 IEEE 3rd International Conference on Artificial Intelligence Circuits and Systems (AICAS), 2021.
-[[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />](https://www.researchgate.net/profile/David-Atienza-2/publication/352701942_Self-Aware_Anomaly-Detection_for_Epilepsy_Monitoring_on_Low-Power_Wearable_Electrocardiographic_Devices/links/60f098c50859317dbde5f905/Self-Aware-Anomaly-Detection-for-Epilepsy-Monitoring-on-Low-Power-Wearable-Electrocardiographic-Devices.pdf) | [DOI](https://doi.org/10.1109/AICAS51828.2021.9458555)]
-* Nordgreen, Tine, et al. **Challenges and possible solutions in cross-disciplinary and cross-sectorial research teams within the domain of e-mental health.** Journal of Enabling Technologies, 2021.
-* Mukhiya, Suresh Kumar, <b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve. **Artificial Intelligence in Mental Health.** Artificial Intelligence: Models, Algorithms and Applications, 2021.
-* <b>Amin Aminifar</b>, Lamo, Yngve, Pun, Ka I, Rabbi, Fazle. **A Practical Methodology for Anonymization of Structured Health Data.** 2019 17th Scandinavian Conference on Health Informatics (SHI), 2019.
-* Shokri, Matin, Khasteh, Seyed Hossein, <b>Amin Aminifar</b>. **Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning.** International Journal of Fuzzy Systems, 2019.
-[[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />](https://link.springer.com/content/pdf/10.1007/s40815-019-00633-x.pdf) | [DOI](https://doi.org/10.1007/s40815-019-00633-x)]
-* Sopic, Dionisije, <b>Amin Aminifar</b>, Aminifar, Amir, Atienza, David. **Real-Time Event-Driven Classification Technique for Early Detection and Prevention of Myocardial Infarction on Wearable Systems.** IEEE Transactions on Biomedical Circuits and Systems (TBioCAS), 2018.
-<!--[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />]() | -->
-[[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />](https://infoscience.epfl.ch/server/api/core/bitstreams/5e4f7522-77bb-4483-9f93-b5390c880296/content) | [DOI](https://doi.org/10.1109/TBCAS.2018.2848477)]
-* Sopic, Dionisije, <b>Amin Aminifar</b>, Aminifar, Amir, Atienza, David. **Real-time classification technique for early detection and prevention of myocardial infarction on wearable devices.** 2017 IEEE Biomedical Circuits and Systems Conference (BioCAS), 2017.
-<!--[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />]() | -->
-[[<img src="https://github.com/AminAminifar/info/blob/master/files/icons/pdf-icon.png?raw=true" alt=" PDF" width="16" />](https://infoscience.epfl.ch/bitstreams/ce6cf7bf-8f4a-4a9f-a1a6-8c1122d93419/download) | [DOI](https://doi.org/10.1109/BIOCAS.2017.8325140)]
-* Shakibhamedan, Salar, <b>Amin Aminifar</b>, Nima Taherinejad, Axel Jantsch. **EASE: Energy Optimization through Adaptation – A Review of Runtime Energy-Aware Approximate Deep Learning Algorithms.** TechRxiv, 2024. DOI: 10.36227/techrxiv.170723230.09169589/v1
-* Traunmueller, Peter, Anice Jahanjoo, Soheil Khooyooz, <b>Amin Aminifar</b>, Nima TaheriNejad. **Wearable Healthcare Devices for Monitoring Stress and Concentration Level in Workplace Environments.** arXiv 2406.05813, 2024.
-{: .publication-list }
+<div class="publication-list">
+<article class="publication-entry">
+  <h3>Federated Learning under Unreliable Clients for Water Monitoring</h3>
+  <p><b>Amin Aminifar</b>, Denisa-Andreea Constantinescu, David Atienza.</p>
+  <p class="pub-venue">IEEE International Smart Cities Conference (ISC2), 2026</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2026Federated1,
+  title = {Federated Learning under Unreliable Clients for Water Monitoring},
+  author = {Amin Aminifar and Denisa-Andreea Constantinescu and David Atienza},
+  booktitle = {IEEE International Smart Cities Conference (ISC2)},
+  year = {2026}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection</h3>
+  <p><b>Amin Aminifar</b>, Jonathan Dan, David Atienza.</p>
+  <p class="pub-venue">International Joint Conference on Neural Networks (IJCNN), 2025</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025Federated2,
+  title = {Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection},
+  author = {Amin Aminifar and Jonathan Dan and David Atienza},
+  booktitle = {International Joint Conference on Neural Networks (IJCNN)},
+  year = {2025}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Robustness and Privacy Interplay in Patient Membership Inference</h3>
+  <p>Anahita Baninajjar, <b>Amin Aminifar</b>, Kamran Hosseini, Amir Aminifar, Ahmed Rezine.</p>
+  <p class="pub-venue">International Joint Conference on Neural Networks (IJCNN), 2025</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://portal.research.lu.se/files/227035246/RobustnessPrivacy_IJCNN25.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/IJCNN64981.2025.11227914">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025Robustness3,
+  title = {Robustness and Privacy Interplay in Patient Membership Inference},
+  author = {Anahita Baninajjar and Amin Aminifar and Kamran Hosseini and Amir Aminifar and Ahmed Rezine},
+  booktitle = {International Joint Conference on Neural Networks (IJCNN)},
+  year = {2025},
+  doi = {10.1109/IJCNN64981.2025.11227914}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Federated Learning for Obstacle Detection to Assist the Visually-Impaired Using Augmented Reality</h3>
+  <p>Fatemeh Akbarian, Robbe Vlaeminck, Joran Verheijen, <b>Amin Aminifar</b>, Amir Aminifar.</p>
+  <p class="pub-venue">28th Euromicro Conference on Digital System Design (DSD), 2025</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025Federated4,
+  title = {Federated Learning for Obstacle Detection to Assist the Visually-Impaired Using Augmented Reality},
+  author = {Fatemeh Akbarian and Robbe Vlaeminck and Joran Verheijen and Amin Aminifar and Amir Aminifar},
+  booktitle = {28th Euromicro Conference on Digital System Design (DSD)},
+  year = {2025}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>IDNoise: Resource-Aware Machine Learning-Based Noise and SNR Detection in Electrocardiogram Signals</h3>
+  <p>Soheil Khooyooz, Vimala Bauer, Anice Jahanjoo, Mostafa Haghi, <b>Amin Aminifar</b>, Nima TaheriNejad.</p>
+  <p class="pub-venue">47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2025</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025IDNoise5,
+  title = {IDNoise: Resource-Aware Machine Learning-Based Noise and SNR Detection in Electrocardiogram Signals},
+  author = {Soheil Khooyooz and Vimala Bauer and Anice Jahanjoo and Mostafa Haghi and Amin Aminifar and Nima TaheriNejad},
+  booktitle = {47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
+  year = {2025}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Privacy-Preserving Edge Federated Learning for Intelligent Mobile-Health Systems</h3>
+  <p><b>Amin Aminifar</b>, Matin Shokri, Amir Aminifar.</p>
+  <p class="pub-venue">Future Generation Computer Systems, 2024</p>
+  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2024PrivacyPreserving6,
+  title = {Privacy-Preserving Edge Federated Learning for Intelligent Mobile-Health Systems},
+  author = {Amin Aminifar and Matin Shokri and Amir Aminifar},
+  journal = {Future Generation Computer Systems},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>LightFF: Lightweight Inference for Forward-Forward Algorithm</h3>
+  <p><b>Amin Aminifar</b>, Baichuan Huang, Azra Abtahi, Amir Aminifar.</p>
+  <p class="pub-venue">27th European Conference on Artificial Intelligence, 2024</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024LightFF7,
+  title = {LightFF: Lightweight Inference for Forward-Forward Algorithm},
+  author = {Amin Aminifar and Baichuan Huang and Azra Abtahi and Amir Aminifar},
+  booktitle = {27th European Conference on Artificial Intelligence},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>RecogNoise: Machine-Learning-Based Recognition of Noisy Segments in Electrocardiogram Signals</h3>
+  <p><b>Amin Aminifar</b>, Khooyooz, Soheil, Jahanjoo, Anice, Shakibhamedan, Salar, TaheriNejad, Nima.</p>
+  <p class="pub-venue">IEEE International Symposium on Circuits and Systems (ISCAS), 2024</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024RecogNoise8,
+  title = {RecogNoise: Machine-Learning-Based Recognition of Noisy Segments in Electrocardiogram Signals},
+  author = {Amin Aminifar and Khooyooz and Soheil and Jahanjoo and Anice and Shakibhamedan and Salar and TaheriNejad and Nima},
+  booktitle = {IEEE International Symposium on Circuits and Systems (ISCAS)},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Privacy-Preserving Federated Interpretability</h3>
+  <p>Abtahi, Azra, <b>Amin Aminifar</b>, Amir Aminifar.</p>
+  <p class="pub-venue">IEEE International Conference on Big Data (BigData), 2024</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://lup.lub.lu.se/search/files/200283700/BigData2024_12_.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/BigData62323.2024.10825590">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024PrivacyPreserving9,
+  title = {Privacy-Preserving Federated Interpretability},
+  author = {Abtahi and Azra and Amin Aminifar and Amir Aminifar},
+  booktitle = {IEEE International Conference on Big Data (BigData)},
+  year = {2024},
+  doi = {10.1109/BigData62323.2024.10825590}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Harnessing Approximate Computing for Machine Learning</h3>
+  <p>Shakibhamedan, Salar, <b>Amin Aminifar</b> and Luke Vassallo and Nima TaheriNejad.</p>
+  <p class="pub-venue">IEEE Computer Society Annual Symposium on VLSI (ISVLSI), 2024</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024Harnessing10,
+  title = {Harnessing Approximate Computing for Machine Learning},
+  author = {Shakibhamedan and Salar and Amin Aminifar and Luke Vassallo and Nima TaheriNejad},
+  booktitle = {IEEE Computer Society Annual Symposium on VLSI (ISVLSI)},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>A Novel Machine-Learning-Based Noise Detection Method for Photoplethysmography Signals</h3>
+  <p>Khooyooz, Soheil, Jahanjoo, Anice, <b>Amin Aminifar</b>, TaheriNejad, Nima.</p>
+  <p class="pub-venue">2024 46th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2024</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024A11,
+  title = {A Novel Machine-Learning-Based Noise Detection Method for Photoplethysmography Signals},
+  author = {Khooyooz and Soheil and Jahanjoo and Anice and Amin Aminifar and TaheriNejad and Nima},
+  booktitle = {2024 46th Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>High-Accuracy Stress Detection Using Wrist-Worn PPG Sensors</h3>
+  <p>Jahanjoo, Anice, TaheriNejad, Nima, <b>Amin Aminifar</b>.</p>
+  <p class="pub-venue">IEEE International Symposium on Circuits and Systems (ISCAS), 2024</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024HighAccuracy12,
+  title = {High-Accuracy Stress Detection Using Wrist-Worn PPG Sensors},
+  author = {Jahanjoo and Anice and TaheriNejad and Nima and Amin Aminifar},
+  booktitle = {IEEE International Symposium on Circuits and Systems (ISCAS)},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>An Analytical Approach to Enhancing DNN Efficiency and Accuracy Using Approximate Multiplication</h3>
+  <p>Shakibhamedan, Salar, Anice Jahanjoo, <b>Amin Aminifar</b>, Nima Amirafshar, Nima TaheriNejad, Axel Jantsch.</p>
+  <p class="pub-venue">Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization (WANT@ICML), 2024</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2024An13,
+  title = {An Analytical Approach to Enhancing DNN Efficiency and Accuracy Using Approximate Multiplication},
+  author = {Shakibhamedan and Salar and Anice Jahanjoo and Amin Aminifar and Nima Amirafshar and Nima TaheriNejad and Axel Jantsch},
+  booktitle = {Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization (WANT@ICML)},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Extremely Randomized Trees With Privacy Preservation for Distributed Structured Health Data</h3>
+  <p><b>Amin Aminifar</b>, Shokri, Matin, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve.</p>
+  <p class="pub-venue">IEEE Access, 2022</p>
+  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2022Extremely14,
+  title = {Extremely Randomized Trees With Privacy Preservation for Distributed Structured Health Data},
+  author = {Amin Aminifar and Shokri and Matin and Rabbi and Fazle and Pun and Violet Ka I and Lamo and Yngve},
+  journal = {IEEE Access},
+  year = {2022}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Privacy-Preserving Machine Learning and Data Sharing in Healthcare Applications</h3>
+  <p><b>Amin Aminifar</b>.</p>
+  <p class="pub-venue">Ph.D. Thesis, 2022</p>
+  <div class="pub-actions"><span class="pub-type">Thesis</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@phdthesis{Aminifar2022PrivacyPreserving15,
+  title = {Privacy-Preserving Machine Learning and Data Sharing in Healthcare Applications},
+  author = {Amin Aminifar},
+  howpublished = {Ph.D. Thesis},
+  year = {2022}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Towards adaptive technology in routine mental health care</h3>
+  <p>Lamo, Yngve, et al.</p>
+  <p class="pub-venue">DIGITAL HEALTH, 2022</p>
+  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2022Towards16,
+  title = {Towards adaptive technology in routine mental health care},
+  author = {Lamo and Yngve and et al},
+  journal = {DIGITAL HEALTH},
+  year = {2022}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Privacy preserving distributed extremely randomized trees</h3>
+  <p><b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Ka I, Lamo, Yngve.</p>
+  <p class="pub-venue">Proceedings of the 36th Annual ACM Symposium on Applied Computing (SAC), 2021</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021Privacy17,
+  title = {Privacy preserving distributed extremely randomized trees},
+  author = {Amin Aminifar and Rabbi and Fazle and Pun and Ka I and Lamo and Yngve},
+  booktitle = {Proceedings of the 36th Annual ACM Symposium on Applied Computing (SAC)},
+  year = {2021}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Scalable Privacy-Preserving Distributed Extremely Randomized Trees for Structured Data With Multiple Colluding Parties</h3>
+  <p><b>Amin Aminifar</b>, Rabbi, Fazle, Lamo, Yngve.</p>
+  <p class="pub-venue">ICASSP 2021-2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2021</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021Scalable18,
+  title = {Scalable Privacy-Preserving Distributed Extremely Randomized Trees for Structured Data With Multiple Colluding Parties},
+  author = {Amin Aminifar and Rabbi and Fazle and Lamo and Yngve},
+  booktitle = {ICASSP 2021-2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year = {2021}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Diversity-Aware Anonymization for Structured Health Data</h3>
+  <p><b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve.</p>
+  <p class="pub-venue">2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2021</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021DiversityAware19,
+  title = {Diversity-Aware Anonymization for Structured Health Data},
+  author = {Amin Aminifar and Rabbi and Fazle and Pun and Violet Ka I and Lamo and Yngve},
+  booktitle = {2021 43rd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)},
+  year = {2021}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Monitoring Motor Activity Data for Detecting Patients’ Depression Using Data Augmentation and Privacy-Preserving Distributed Learning</h3>
+  <p><b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve.</p>
+  <p class="pub-venue">2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2021</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021Monitoring20,
+  title = {Monitoring Motor Activity Data for Detecting Patients’ Depression Using Data Augmentation and Privacy-Preserving Distributed Learning},
+  author = {Amin Aminifar and Rabbi and Fazle and Pun and Violet Ka I and Lamo and Yngve},
+  booktitle = {2021 43rd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)},
+  year = {2021}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Self-Aware Anomaly-Detection for Epilepsy Monitoring on Low-Power Wearable Electrocardiographic Devices</h3>
+  <p>Forooghifar, Farnaz, <b>Amin Aminifar</b>, Teijeiro, Tomas, Aminifar, Amir, Jeppesen, Jesper, Beniczky, Sandor, Atienza, David.</p>
+  <p class="pub-venue">2021 IEEE 3rd International Conference on Artificial Intelligence Circuits and Systems (AICAS), 2021</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://www.researchgate.net/profile/David-Atienza-2/publication/352701942_Self-Aware_Anomaly-Detection_for_Epilepsy_Monitoring_on_Low-Power_Wearable_Electrocardiographic_Devices/links/60f098c50859317dbde5f905/Self-Aware-Anomaly-Detection-for-Epilepsy-Monitoring-on-Low-Power-Wearable-Electrocardiographic-Devices.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/AICAS51828.2021.9458555">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021SelfAware21,
+  title = {Self-Aware Anomaly-Detection for Epilepsy Monitoring on Low-Power Wearable Electrocardiographic Devices},
+  author = {Forooghifar and Farnaz and Amin Aminifar and Teijeiro and Tomas and Aminifar and Amir and Jeppesen and Jesper and Beniczky and Sandor and Atienza and David},
+  booktitle = {2021 IEEE 3rd International Conference on Artificial Intelligence Circuits and Systems (AICAS)},
+  year = {2021},
+  doi = {10.1109/AICAS51828.2021.9458555}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Challenges and possible solutions in cross-disciplinary and cross-sectorial research teams within the domain of e-mental health</h3>
+  <p>Nordgreen, Tine, et al.</p>
+  <p class="pub-venue">Journal of Enabling Technologies, 2021</p>
+  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2021Challenges22,
+  title = {Challenges and possible solutions in cross-disciplinary and cross-sectorial research teams within the domain of e-mental health},
+  author = {Nordgreen and Tine and et al},
+  journal = {Journal of Enabling Technologies},
+  year = {2021}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Artificial Intelligence in Mental Health</h3>
+  <p>Mukhiya, Suresh Kumar, <b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve.</p>
+  <p class="pub-venue">Artificial Intelligence: Models, Algorithms and Applications, 2021</p>
+  <div class="pub-actions"><span class="pub-type">Book Chapter</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@misc{Aminifar2021Artificial23,
+  title = {Artificial Intelligence in Mental Health},
+  author = {Mukhiya and Suresh Kumar and Amin Aminifar and Rabbi and Fazle and Pun and Violet Ka I and Lamo and Yngve},
+  howpublished = {Artificial Intelligence: Models, Algorithms and Applications},
+  year = {2021}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>A Practical Methodology for Anonymization of Structured Health Data</h3>
+  <p><b>Amin Aminifar</b>, Lamo, Yngve, Pun, Ka I, Rabbi, Fazle.</p>
+  <p class="pub-venue">2019 17th Scandinavian Conference on Health Informatics (SHI), 2019</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2019A24,
+  title = {A Practical Methodology for Anonymization of Structured Health Data},
+  author = {Amin Aminifar and Lamo and Yngve and Pun and Ka I and Rabbi and Fazle},
+  booktitle = {2019 17th Scandinavian Conference on Health Informatics (SHI)},
+  year = {2019}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning</h3>
+  <p>Shokri, Matin, Khasteh, Seyed Hossein, <b>Amin Aminifar</b>.</p>
+  <p class="pub-venue">International Journal of Fuzzy Systems, 2019</p>
+  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://link.springer.com/content/pdf/10.1007/s40815-019-00633-x.pdf">PDF ↗</a> <a href="https://doi.org/10.1007/s40815-019-00633-x">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2019Adaptive25,
+  title = {Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning},
+  author = {Shokri and Matin and Khasteh and Seyed Hossein and Amin Aminifar},
+  journal = {International Journal of Fuzzy Systems},
+  year = {2019},
+  doi = {10.1007/s40815-019-00633-x}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Real-Time Event-Driven Classification Technique for Early Detection and Prevention of Myocardial Infarction on Wearable Systems</h3>
+  <p>Sopic, Dionisije, <b>Amin Aminifar</b>, Aminifar, Amir, Atienza, David.</p>
+  <p class="pub-venue">IEEE Transactions on Biomedical Circuits and Systems (TBioCAS), 2018</p>
+  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://infoscience.epfl.ch/server/api/core/bitstreams/5e4f7522-77bb-4483-9f93-b5390c880296/content">PDF ↗</a> <a href="https://doi.org/10.1109/TBCAS.2018.2848477">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2018RealTime26,
+  title = {Real-Time Event-Driven Classification Technique for Early Detection and Prevention of Myocardial Infarction on Wearable Systems},
+  author = {Sopic and Dionisije and Amin Aminifar and Aminifar and Amir and Atienza and David},
+  journal = {IEEE Transactions on Biomedical Circuits and Systems (TBioCAS)},
+  year = {2018},
+  doi = {10.1109/TBCAS.2018.2848477}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Real-time classification technique for early detection and prevention of myocardial infarction on wearable devices</h3>
+  <p>Sopic, Dionisije, <b>Amin Aminifar</b>, Aminifar, Amir, Atienza, David.</p>
+  <p class="pub-venue">2017 IEEE Biomedical Circuits and Systems Conference (BioCAS), 2017</p>
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://infoscience.epfl.ch/bitstreams/ce6cf7bf-8f4a-4a9f-a1a6-8c1122d93419/download">PDF ↗</a> <a href="https://doi.org/10.1109/BIOCAS.2017.8325140">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2017Realtime27,
+  title = {Real-time classification technique for early detection and prevention of myocardial infarction on wearable devices},
+  author = {Sopic and Dionisije and Amin Aminifar and Aminifar and Amir and Atienza and David},
+  booktitle = {2017 IEEE Biomedical Circuits and Systems Conference (BioCAS)},
+  year = {2017},
+  doi = {10.1109/BIOCAS.2017.8325140}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>EASE: Energy Optimization through Adaptation – A Review of Runtime Energy-Aware Approximate Deep Learning Algorithms</h3>
+  <p>Shakibhamedan, Salar, <b>Amin Aminifar</b>, Nima Taherinejad, Axel Jantsch.</p>
+  <p class="pub-venue">TechRxiv, 2024. DOI: 10.36227/techrxiv.170723230.09169589/v1</p>
+  <div class="pub-actions"><span class="pub-type">Preprint</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@misc{Aminifar2024EASE28,
+  title = {EASE: Energy Optimization through Adaptation – A Review of Runtime Energy-Aware Approximate Deep Learning Algorithms},
+  author = {Shakibhamedan and Salar and Amin Aminifar and Nima Taherinejad and Axel Jantsch},
+  howpublished = {TechRxiv},
+  year = {2024}
+}</pre></details></div>
+</article>
+<article class="publication-entry">
+  <h3>Wearable Healthcare Devices for Monitoring Stress and Concentration Level in Workplace Environments</h3>
+  <p>Traunmueller, Peter, Anice Jahanjoo, Soheil Khooyooz, <b>Amin Aminifar</b>, Nima TaheriNejad.</p>
+  <p class="pub-venue">arXiv 2406.05813, 2024</p>
+  <div class="pub-actions"><span class="pub-type">Preprint</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@misc{Aminifar2024Wearable29,
+  title = {Wearable Healthcare Devices for Monitoring Stress and Concentration Level in Workplace Environments},
+  author = {Traunmueller and Peter and Anice Jahanjoo and Soheil Khooyooz and Amin Aminifar and Nima TaheriNejad},
+  howpublished = {arXiv 2406.05813},
+  year = {2024}
+}</pre></details></div>
+</article>
+</div>
