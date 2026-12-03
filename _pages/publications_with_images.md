@@ -134,11 +134,13 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Federated Learning for Obstacle Detection to Assist the Visually-Impaired Using Augmented Reality</h3>
   <p>Fatemeh Akbarian, Robbe Vlaeminck, Joran Verheijen, <b>Amin Aminifar</b>, Amir Aminifar.</p>
   <p class="pub-venue">28th Euromicro Conference on Digital System Design (DSD), 2025</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2025Federated4,
-  title = {Federated Learning for Obstacle Detection to Assist the Visually-Impaired Using Augmented Reality},
-  author = {Fatemeh Akbarian and Robbe Vlaeminck and Joran Verheijen and Amin Aminifar and Amir Aminifar},
-  booktitle = {28th Euromicro Conference on Digital System Design (DSD)},
-  year = {2025}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{akbarian2025federated,
+  title={Federated Learning for Obstacle Detection to Assist the Visually-Impaired Using Augmented Reality},
+  author={Akbarian, Fatemeh and Vlaeminck, Robbe and Verheijen, Joran and Aminifar, Amin and Aminifar, Amir},
+  booktitle={2025 28th Euromicro Conference on Digital System Design (DSD)},
+  pages={486--490},
+  year={2025},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
