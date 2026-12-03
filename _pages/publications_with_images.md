@@ -108,7 +108,7 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection</h3>
   <p><b>Amin Aminifar</b>, Jonathan Dan, David Atienza.</p>
   <p class="pub-venue">International Joint Conference on Neural Networks (IJCNN), 2025</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/IJCNN2025_1.pdf">PDF ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2025federated,
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/IJCNN2025_1.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/IJCNN64981.2025.11229372">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2025federated,
   title={Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection},
   author={Aminifar, Amin and Dan, Jonathan and Atienza, David},
   booktitle={2025 International Joint Conference on Neural Networks (IJCNN)},
