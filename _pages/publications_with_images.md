@@ -38,6 +38,20 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   .selected-publication { flex-direction:column; }
   .selected-publication .paper-thumb { width:100%; max-width:260px; height:145px; flex-basis:auto; }
 }
+
+/* Compact typography: override the academic theme's heading defaults */
+.page__content .selected-publications h3,
+.page__content .publication-list h3 { font-size:17px !important; line-height:1.35 !important; margin:0 0 7px !important; font-weight:650; }
+.page__content .selected-publications p,
+.page__content .publication-list p { font-size:15px !important; line-height:1.45 !important; margin:3px 0 !important; }
+.page__content .selected-publications .venue,
+.page__content .publication-list .pub-venue { font-size:14px !important; }
+.page__content .selected-publications .links,
+.page__content .publication-list .pub-actions { font-size:14px !important; }
+.page__content .selected-publication { padding:13px 15px; gap:17px; }
+.page__content .selected-publication .paper-thumb { width:160px; height:110px; object-fit:contain; }
+.page__content .publication-entry { padding:12px 0; }
+.page__content h2 { font-size:23px; }
 </style>
 
 
@@ -45,7 +59,7 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
 
 <div class="selected-publications">
   <div class="selected-publication">
-    <img class="paper-thumb" src="{{ "/files/my_papers_html/images/FGCS2024_visual_abstract.png" | relative_url }}" alt="Privacy-preserving edge federated learning research figure" loading="lazy">
+    <img class="paper-thumb" src="https://aminaminifar.github.io/info/files/my_papers_html/images/FGCS2024_visual_abstract.png" alt="Privacy-preserving edge federated learning research figure" loading="lazy">
     <div class="paper-content">
     <h3>Privacy-Preserving Edge Federated Learning for Intelligent Mobile-Health Systems</h3>
     <p><b>Amin Aminifar</b>, Matin Shokri, Amir Aminifar</p>
@@ -54,7 +68,7 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
     </div>
   </div>
   <div class="selected-publication">
-    <img class="paper-thumb" src="{{ "/files/my_papers_html/images/ECAI2024_visual_abstract.png" | relative_url }}" alt="LightFF research figure" loading="lazy">
+    <img class="paper-thumb" src="https://aminaminifar.github.io/info/files/my_papers_html/images/ECAI2024_visual_abstract.png" alt="LightFF research figure" loading="lazy">
     <div class="paper-content">
     <h3>LightFF: Lightweight Inference for Forward-Forward Algorithm</h3>
     <p><b>Amin Aminifar</b>, Baichuan Huang, Azra Abtahi, Amir Aminifar</p>
@@ -63,7 +77,7 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
     </div>
   </div>
   <div class="selected-publication">
-    <img class="paper-thumb" src="{{ "/files/my_papers_html/images/IJCNN2025_1_visual_abstract.png" | relative_url }}" alt="Federated learning for epilepsy detection research figure" loading="lazy">
+    <img class="paper-thumb" src="https://aminaminifar.github.io/info/files/my_papers_html/images/IJCNN2025_1_visual_abstract.png" alt="Federated learning for epilepsy detection research figure" loading="lazy">
     <div class="paper-content">
     <h3>Federated Learning with Patient-Annotated Data in Epileptic Seizure Detection</h3>
     <p><b>Amin Aminifar</b>, Jonathan Dan, David Atienza</p>
