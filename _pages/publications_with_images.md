@@ -422,7 +422,7 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Real-Time Event-Driven Classification Technique for Early Detection and Prevention of Myocardial Infarction on Wearable Systems</h3>
   <p>Sopic, Dionisije, <b>Amin Aminifar</b>, Aminifar, Amir, Atienza, David.</p>
   <p class="pub-venue">IEEE Transactions on Biomedical Circuits and Systems (TBioCAS), 2018</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://infoscience.epfl.ch/server/api/core/bitstreams/5e4f7522-77bb-4483-9f93-b5390c880296/content">PDF ↗</a> <a href="https://doi.org/10.1109/TBCAS.2018.2848477">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{sopic2018real,
+  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://infoscience.epfl.ch/bitstreams/89c114e6-5dc4-4b31-b6b7-822d414aa851/download">PDF ↗</a> <a href="https://doi.org/10.1109/TBCAS.2018.2848477">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{sopic2018real,
   title={Real-time event-driven classification technique for early detection and prevention of myocardial infarction on wearable systems},
   author={Sopic, Dionisije and Aminifar, Amin and Aminifar, Amir and Atienza, David},
   journal={IEEE transactions on biomedical circuits and systems},
