@@ -407,7 +407,7 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning</h3>
   <p>Shokri, Matin, Khasteh, Seyed Hossein, <b>Amin Aminifar</b>.</p>
   <p class="pub-venue">International Journal of Fuzzy Systems, 2019</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://link.springer.com/content/pdf/10.1007/s40815-019-00633-x.pdf">PDF ↗</a> <a href="https://doi.org/10.1007/s40815-019-00633-x">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{shokri2019adaptive,
+  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://doi.org/10.1007/s40815-019-00633-x">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{shokri2019adaptive,
   title={Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning: M. Shokri et al.},
   author={Shokri, Matin and Khasteh, Seyed Hossein and Aminifar, Amin},
   journal={International Journal of Fuzzy Systems},
