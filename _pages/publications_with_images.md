@@ -437,34 +437,35 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Real-time classification technique for early detection and prevention of myocardial infarction on wearable devices</h3>
   <p>Sopic, Dionisije, <b>Amin Aminifar</b>, Aminifar, Amir, Atienza, David.</p>
   <p class="pub-venue">2017 IEEE Biomedical Circuits and Systems Conference (BioCAS), 2017</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://infoscience.epfl.ch/bitstreams/ce6cf7bf-8f4a-4a9f-a1a6-8c1122d93419/download">PDF ↗</a> <a href="https://doi.org/10.1109/BIOCAS.2017.8325140">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2017Realtime27,
-  title = {Real-time classification technique for early detection and prevention of myocardial infarction on wearable devices},
-  author = {Sopic and Dionisije and Amin Aminifar and Aminifar and Amir and Atienza and David},
-  booktitle = {2017 IEEE Biomedical Circuits and Systems Conference (BioCAS)},
-  year = {2017},
-  doi = {10.1109/BIOCAS.2017.8325140}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://infoscience.epfl.ch/bitstreams/ce6cf7bf-8f4a-4a9f-a1a6-8c1122d93419/download">PDF ↗</a> <a href="https://doi.org/10.1109/BIOCAS.2017.8325140">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{sopic2017real,
+  title={Real-time classification technique for early detection and prevention of myocardial infarction on wearable devices},
+  author={Sopic, Dionisije and Aminifar, Amin and Aminifar, Amir and Atienza, David},
+  booktitle={2017 IEEE Biomedical Circuits and Systems Conference (BioCAS)},
+  pages={1--4},
+  year={2017},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>EASE: Energy Optimization through Adaptation – A Review of Runtime Energy-Aware Approximate Deep Learning Algorithms</h3>
   <p>Shakibhamedan, Salar, <b>Amin Aminifar</b>, Nima Taherinejad, Axel Jantsch.</p>
   <p class="pub-venue">TechRxiv, 2024. DOI: 10.36227/techrxiv.170723230.09169589/v1</p>
-  <div class="pub-actions"><span class="pub-type">Preprint</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@misc{Aminifar2024EASE28,
-  title = {EASE: Energy Optimization through Adaptation – A Review of Runtime Energy-Aware Approximate Deep Learning Algorithms},
-  author = {Shakibhamedan and Salar and Amin Aminifar and Nima Taherinejad and Axel Jantsch},
-  howpublished = {TechRxiv},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Preprint</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{shakibhamedan2024ease,
+  title={Ease: Energy optimization through adaptation--a review of runtime energy-aware approximate deep learning algorithms},
+  author={Shakibhamedan, Salar and Aminifar, Amin and Taherinejad, Nima and Jantsch, Axel},
+  year={2024},
+  publisher={TechRxiv}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Wearable Healthcare Devices for Monitoring Stress and Concentration Level in Workplace Environments</h3>
   <p>Traunmueller, Peter, Anice Jahanjoo, Soheil Khooyooz, <b>Amin Aminifar</b>, Nima TaheriNejad.</p>
   <p class="pub-venue">arXiv 2406.05813, 2024</p>
-  <div class="pub-actions"><span class="pub-type">Preprint</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@misc{Aminifar2024Wearable29,
-  title = {Wearable Healthcare Devices for Monitoring Stress and Concentration Level in Workplace Environments},
-  author = {Traunmueller and Peter and Anice Jahanjoo and Soheil Khooyooz and Amin Aminifar and Nima TaheriNejad},
-  howpublished = {arXiv 2406.05813},
-  year = {2024}
+  <div class="pub-actions"><span class="pub-type">Preprint</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{traunmuller2024wearable,
+  title={Wearable healthcare devices for monitoring stress and attention level in workplace environments},
+  author={Traunmuller, Peter and Jahanjoo, Anice and Khooyooz, Soheil and Aminifar, Amin and TaheriNejad, Nima},
+  journal={arXiv preprint arXiv:2406.05813},
+  year={2024}
 }</pre></details></div>
 </article>
 </div>
