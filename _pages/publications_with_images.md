@@ -353,69 +353,84 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Self-Aware Anomaly-Detection for Epilepsy Monitoring on Low-Power Wearable Electrocardiographic Devices</h3>
   <p>Forooghifar, Farnaz, <b>Amin Aminifar</b>, Teijeiro, Tomas, Aminifar, Amir, Jeppesen, Jesper, Beniczky, Sandor, Atienza, David.</p>
   <p class="pub-venue">2021 IEEE 3rd International Conference on Artificial Intelligence Circuits and Systems (AICAS), 2021</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://www.researchgate.net/profile/David-Atienza-2/publication/352701942_Self-Aware_Anomaly-Detection_for_Epilepsy_Monitoring_on_Low-Power_Wearable_Electrocardiographic_Devices/links/60f098c50859317dbde5f905/Self-Aware-Anomaly-Detection-for-Epilepsy-Monitoring-on-Low-Power-Wearable-Electrocardiographic-Devices.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/AICAS51828.2021.9458555">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021SelfAware21,
-  title = {Self-Aware Anomaly-Detection for Epilepsy Monitoring on Low-Power Wearable Electrocardiographic Devices},
-  author = {Forooghifar and Farnaz and Amin Aminifar and Teijeiro and Tomas and Aminifar and Amir and Jeppesen and Jesper and Beniczky and Sandor and Atienza and David},
-  booktitle = {2021 IEEE 3rd International Conference on Artificial Intelligence Circuits and Systems (AICAS)},
-  year = {2021},
-  doi = {10.1109/AICAS51828.2021.9458555}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://www.researchgate.net/profile/David-Atienza-2/publication/352701942_Self-Aware_Anomaly-Detection_for_Epilepsy_Monitoring_on_Low-Power_Wearable_Electrocardiographic_Devices/links/60f098c50859317dbde5f905/Self-Aware-Anomaly-Detection-for-Epilepsy-Monitoring-on-Low-Power-Wearable-Electrocardiographic-Devices.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/AICAS51828.2021.9458555">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{forooghifar2021self,
+  title={Self-aware anomaly-detection for epilepsy monitoring on low-power wearable electrocardiographic devices},
+  author={Forooghifar, Farnaz and Aminifar, Amin and Teijeiro, Tomas and Aminifar, Amir and Jeppesen, Jesper and Beniczky, Sandor and Atienza, David},
+  booktitle={2021 IEEE 3rd International Conference on Artificial Intelligence Circuits and Systems (AICAS)},
+  pages={1--4},
+  year={2021},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Challenges and possible solutions in cross-disciplinary and cross-sectorial research teams within the domain of e-mental health</h3>
   <p>Nordgreen, Tine, et al.</p>
   <p class="pub-venue">Journal of Enabling Technologies, 2021</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2021Challenges22,
-  title = {Challenges and possible solutions in cross-disciplinary and cross-sectorial research teams within the domain of e-mental health},
-  author = {Nordgreen and Tine and et al},
-  journal = {Journal of Enabling Technologies},
-  year = {2021}
+  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{nordgreen2021challenges,
+  title={Challenges and possible solutions in cross-disciplinary and cross-sectorial research teams within the domain of e-mental health},
+  author={Nordgreen, Tine and Rabbi, Fazle and Torresen, Jim and Skar, Yngvar Sigmund and Guribye, Frode and Inal, Yavuz and Flobakk, Eivind and Wake, Jo Dugstad and Mukhiya, Suresh Kumar and Aminifar, Amin and others},
+  journal={Journal of Enabling Technologies},
+  volume={15},
+  number={4},
+  pages={241--251},
+  year={2021},
+  publisher={Emerald Publishing Limited}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Artificial Intelligence in Mental Health</h3>
   <p>Mukhiya, Suresh Kumar, <b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve.</p>
   <p class="pub-venue">Artificial Intelligence: Models, Algorithms and Applications, 2021</p>
-  <div class="pub-actions"><span class="pub-type">Book Chapter</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@misc{Aminifar2021Artificial23,
-  title = {Artificial Intelligence in Mental Health},
-  author = {Mukhiya and Suresh Kumar and Amin Aminifar and Rabbi and Fazle and Pun and Violet Ka I and Lamo and Yngve},
-  howpublished = {Artificial Intelligence: Models, Algorithms and Applications},
-  year = {2021}
+  <div class="pub-actions"><span class="pub-type">Book Chapter</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@incollection{mukhiya2021artificial,
+  title={Artificial Intelligence in Mental Health},
+  author={Mukhiya, Suresh Kumar and Aminifar, Amin and Rabbi, Fazle and Pun, Violet Ka I and Lamo, Yngve},
+  booktitle={Artificial Intelligence: Models, Algorithms and Applications},
+  pages={13--34},
+  year={2021},
+  publisher={Bentham Science Publishers}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>A Practical Methodology for Anonymization of Structured Health Data</h3>
   <p><b>Amin Aminifar</b>, Lamo, Yngve, Pun, Ka I, Rabbi, Fazle.</p>
   <p class="pub-venue">2019 17th Scandinavian Conference on Health Informatics (SHI), 2019</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2019A24,
-  title = {A Practical Methodology for Anonymization of Structured Health Data},
-  author = {Amin Aminifar and Lamo and Yngve and Pun and Ka I and Rabbi and Fazle},
-  booktitle = {2019 17th Scandinavian Conference on Health Informatics (SHI)},
-  year = {2019}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2019practical,
+  title={A practical methodology for anonymization of structured health data},
+  author={Aminifar, Amin and Lamo, Yngve and Pun, Ka I and Rabbi, Fazle},
+  booktitle={Proceedings of the 17th Scandinavian Conference on Health Informatics},
+  volume={12},
+  pages={13},
+  year={2019}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning</h3>
   <p>Shokri, Matin, Khasteh, Seyed Hossein, <b>Amin Aminifar</b>.</p>
   <p class="pub-venue">International Journal of Fuzzy Systems, 2019</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://link.springer.com/content/pdf/10.1007/s40815-019-00633-x.pdf">PDF ↗</a> <a href="https://doi.org/10.1007/s40815-019-00633-x">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2019Adaptive25,
-  title = {Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning},
-  author = {Shokri and Matin and Khasteh and Seyed Hossein and Amin Aminifar},
-  journal = {International Journal of Fuzzy Systems},
-  year = {2019},
-  doi = {10.1007/s40815-019-00633-x}
+  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://link.springer.com/content/pdf/10.1007/s40815-019-00633-x.pdf">PDF ↗</a> <a href="https://doi.org/10.1007/s40815-019-00633-x">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{shokri2019adaptive,
+  title={Adaptive Fuzzy Watkins: A New Adaptive Approach for Eligibility Traces in Reinforcement Learning: M. Shokri et al.},
+  author={Shokri, Matin and Khasteh, Seyed Hossein and Aminifar, Amin},
+  journal={International Journal of Fuzzy Systems},
+  volume={21},
+  number={5},
+  pages={1443--1454},
+  year={2019},
+  publisher={Springer}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Real-Time Event-Driven Classification Technique for Early Detection and Prevention of Myocardial Infarction on Wearable Systems</h3>
   <p>Sopic, Dionisije, <b>Amin Aminifar</b>, Aminifar, Amir, Atienza, David.</p>
   <p class="pub-venue">IEEE Transactions on Biomedical Circuits and Systems (TBioCAS), 2018</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://infoscience.epfl.ch/server/api/core/bitstreams/5e4f7522-77bb-4483-9f93-b5390c880296/content">PDF ↗</a> <a href="https://doi.org/10.1109/TBCAS.2018.2848477">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2018RealTime26,
-  title = {Real-Time Event-Driven Classification Technique for Early Detection and Prevention of Myocardial Infarction on Wearable Systems},
-  author = {Sopic and Dionisije and Amin Aminifar and Aminifar and Amir and Atienza and David},
-  journal = {IEEE Transactions on Biomedical Circuits and Systems (TBioCAS)},
-  year = {2018},
-  doi = {10.1109/TBCAS.2018.2848477}
+  <div class="pub-actions"><span class="pub-type">Journal</span> <a href="https://infoscience.epfl.ch/server/api/core/bitstreams/5e4f7522-77bb-4483-9f93-b5390c880296/content">PDF ↗</a> <a href="https://doi.org/10.1109/TBCAS.2018.2848477">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{sopic2018real,
+  title={Real-time event-driven classification technique for early detection and prevention of myocardial infarction on wearable systems},
+  author={Sopic, Dionisije and Aminifar, Amin and Aminifar, Amir and Atienza, David},
+  journal={IEEE transactions on biomedical circuits and systems},
+  volume={12},
+  number={5},
+  pages={982--992},
+  year={2018},
+  publisher={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
