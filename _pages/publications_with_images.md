@@ -288,11 +288,14 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Towards adaptive technology in routine mental health care</h3>
   <p>Lamo, Yngve, et al.</p>
   <p class="pub-venue">DIGITAL HEALTH, 2022</p>
-  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{Aminifar2022Towards16,
-  title = {Towards adaptive technology in routine mental health care},
-  author = {Lamo and Yngve and et al},
-  journal = {DIGITAL HEALTH},
-  year = {2022}
+  <div class="pub-actions"><span class="pub-type">Journal</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@article{lamo2022towards,
+  title={Towards adaptive technology in routine mental health care},
+  author={Lamo, Yngve and Mukhiya, Suresh K and Rabbi, Fazle and Aminifar, Amin and Lillehaug, Svein I and T{\o}rresen, Jim and H Pham, Minh and C{\^o}t{\`e}-Allard, Ulysse and Noori, Farzan M and Guribye, Frode and others},
+  journal={Digital Health},
+  volume={8},
+  pages={20552076221128678},
+  year={2022},
+  publisher={SAGE Publications, Sage UK: London, England}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
