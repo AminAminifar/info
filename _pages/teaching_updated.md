@@ -44,6 +44,6 @@ author_profile: true
 <div class="teaching-list">
   <div class="teaching-entry teaching-guest">
     <p><strong>Emerging Computing Paradigms</strong> — Machine Learning module</p>
-    <p class="teaching-meta">Heidelberg University · Fall 2024</p>
+    <p class="teaching-meta">Heidelberg University · Fall 2023</p>
   </div>
 </div>
