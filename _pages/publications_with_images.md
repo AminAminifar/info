@@ -277,11 +277,11 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Privacy-Preserving Machine Learning and Data Sharing in Healthcare Applications</h3>
   <p><b>Amin Aminifar</b>.</p>
   <p class="pub-venue">Ph.D. Thesis, 2022</p>
-  <div class="pub-actions"><span class="pub-type">Thesis</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@phdthesis{Aminifar2022PrivacyPreserving15,
-  title = {Privacy-Preserving Machine Learning and Data Sharing in Healthcare Applications},
-  author = {Amin Aminifar},
-  howpublished = {Ph.D. Thesis},
-  year = {2022}
+  <div class="pub-actions"><span class="pub-type">Thesis</span> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@misc{aminifar2022privacy,
+  title={Privacy-Preserving Machine Learning and Data Sharing in Healthcare Applications},
+  author={Aminifar, Amin},
+  year={2022},
+  publisher={H{\o}gskulen p{\aa} Vestlandet}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
@@ -299,44 +299,51 @@ You can also find my articles on <a href="{{ author.googlescholar }}">Google Sch
   <h3>Privacy preserving distributed extremely randomized trees</h3>
   <p><b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Ka I, Lamo, Yngve.</p>
   <p class="pub-venue">Proceedings of the 36th Annual ACM Symposium on Applied Computing (SAC), 2021</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/SAC2021.pdf">PDF ↗</a> <a href="https://doi.org/10.1145/3412841.3442110">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021Privacy17,
-  title = {Privacy preserving distributed extremely randomized trees},
-  author = {Amin Aminifar and Rabbi and Fazle and Pun and Ka I and Lamo and Yngve},
-  booktitle = {Proceedings of the 36th Annual ACM Symposium on Applied Computing (SAC)},
-  year = {2021}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/SAC2021.pdf">PDF ↗</a> <a href="https://doi.org/10.1145/3412841.3442110">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2021privacy,
+  title={Privacy preserving distributed extremely randomized trees},
+  author={Aminifar, Amin and Rabbi, Fazle and Pun, Ka I and Lamo, Yngve},
+  booktitle={Proceedings of the 36th annual acm symposium on applied computing},
+  pages={1102--1105},
+  year={2021}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Scalable Privacy-Preserving Distributed Extremely Randomized Trees for Structured Data With Multiple Colluding Parties</h3>
   <p><b>Amin Aminifar</b>, Rabbi, Fazle, Lamo, Yngve.</p>
   <p class="pub-venue">ICASSP 2021-2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2021</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/ICASSP2021.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/ICASSP39728.2021.9413632">DOI ↗</a>  <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021Scalable18,
-  title = {Scalable Privacy-Preserving Distributed Extremely Randomized Trees for Structured Data With Multiple Colluding Parties},
-  author = {Amin Aminifar and Rabbi and Fazle and Lamo and Yngve},
-  booktitle = {ICASSP 2021-2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-  year = {2021}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/ICASSP2021.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/ICASSP39728.2021.9413632">DOI ↗</a>  <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2021scalable,
+  title={Scalable privacy-preserving distributed extremely randomized trees for structured data with multiple colluding parties},
+  author={Aminifar, Amin and Rabbi, Fazle and Lamo, Yngve},
+  booktitle={ICASSP 2021-2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={2655--2659},
+  year={2021},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Diversity-Aware Anonymization for Structured Health Data</h3>
   <p><b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve.</p>
   <p class="pub-venue">2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2021</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/EMBC2021_2.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/EMBC46164.2021.9629918">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021DiversityAware19,
-  title = {Diversity-Aware Anonymization for Structured Health Data},
-  author = {Amin Aminifar and Rabbi and Fazle and Pun and Violet Ka I and Lamo and Yngve},
-  booktitle = {2021 43rd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)},
-  year = {2021}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/EMBC2021_2.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/EMBC46164.2021.9629918">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2021diversity,
+  title={Diversity-aware anonymization for structured health data},
+  author={Aminifar, Amin and Rabbi, Fazle and Pun, Violet Ka I and Lamo, Yngve},
+  booktitle={2021 43rd Annual International Conference of the IEEE Engineering in Medicine \& Biology Society (EMBC)},
+  pages={2148--2154},
+  year={2021},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
   <h3>Monitoring Motor Activity Data for Detecting Patients’ Depression Using Data Augmentation and Privacy-Preserving Distributed Learning</h3>
   <p><b>Amin Aminifar</b>, Rabbi, Fazle, Pun, Violet Ka I, Lamo, Yngve.</p>
   <p class="pub-venue">2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), 2021</p>
-  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/EMBC2021_1.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/EMBC46164.2021.9630592">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{Aminifar2021Monitoring20,
-  title = {Monitoring Motor Activity Data for Detecting Patients’ Depression Using Data Augmentation and Privacy-Preserving Distributed Learning},
-  author = {Amin Aminifar and Rabbi and Fazle and Pun and Violet Ka I and Lamo and Yngve},
-  booktitle = {2021 43rd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)},
-  year = {2021}
+  <div class="pub-actions"><span class="pub-type">Conference</span> <a href="https://aminaminifar.github.io/info/files/my_papers/EMBC2021_1.pdf">PDF ↗</a> <a href="https://doi.org/10.1109/EMBC46164.2021.9630592">DOI ↗</a> <details class="bibtex-details"><summary>BibTeX ↗</summary><pre>@inproceedings{aminifar2021monitoring,
+  title={Monitoring motor activity data for detecting patients’ depression using data augmentation and privacy-preserving distributed learning},
+  author={Aminifar, Amin and Rabbi, Fazle and Pun, Violet Ka I and Lamo, Yngve},
+  booktitle={2021 43rd Annual International Conference of the IEEE Engineering in Medicine \& Biology Society (EMBC)},
+  pages={2163--2169},
+  year={2021},
+  organization={IEEE}
 }</pre></details></div>
 </article>
 <article class="publication-entry">
