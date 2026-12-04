@@ -19,6 +19,7 @@ author_profile: true
 * Reviewer, IEEE Journal of Biomedical and Health Informatics
 * Reviewer, IEEE Internet of Things Journal
 * Reviewer, IEEE Transactions on Emerging Topics in Computing
+* Reviewer, Communications AI & Computing (Springer Nature)
 * Reviewer, Scientific Reports (Nature Portfolio)
 * Reviewer, Computer (IEEE Computer Society)
 
